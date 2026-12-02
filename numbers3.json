@@ -1,5 +1,5 @@
 {
-  "total": 7125,
+  "total": 7127,
   "data": [
     {
       "round": 1,
@@ -192373,6 +192373,60 @@
         "mini": {
           "count": 657,
           "amount": 9800
+        }
+      }
+    },
+    {
+      "round": 7126,
+      "date": "2026-12-01",
+      "numbers": "115",
+      "prizes": {
+        "straight": {
+          "count": 111,
+          "amount": 72600
+        },
+        "box": {
+          "count": 234,
+          "amount": 24200
+        },
+        "set_straight": {
+          "count": 282,
+          "amount": 48400
+        },
+        "set_box": {
+          "count": 282,
+          "amount": 12100
+        },
+        "mini": {
+          "count": 376,
+          "amount": 7200
+        }
+      }
+    },
+    {
+      "round": 7127,
+      "date": "2026-12-02",
+      "numbers": "515",
+      "prizes": {
+        "straight": {
+          "count": 155,
+          "amount": 67300
+        },
+        "box": {
+          "count": 259,
+          "amount": 22400
+        },
+        "set_straight": {
+          "count": 248,
+          "amount": 44800
+        },
+        "set_box": {
+          "count": 418,
+          "amount": 11200
+        },
+        "mini": {
+          "count": 376,
+          "amount": 6700
         }
       }
     }
