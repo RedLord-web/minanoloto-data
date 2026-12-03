@@ -1,5 +1,5 @@
 {
-  "total": 2159,
+  "total": 2160,
   "data": [
     {
       "round": 1,
@@ -77724,6 +77724,42 @@
         }
       },
       "carryover": 38160052
+    },
+    {
+      "round": 2160,
+      "date": "2026-12-03",
+      "numbers": [
+        3,
+        13,
+        14,
+        23,
+        30,
+        35
+      ],
+      "bonus": 31,
+      "prizes": {
+        "1st": {
+          "count": 0,
+          "amount": 0
+        },
+        "2nd": {
+          "count": 12,
+          "amount": 5591300
+        },
+        "3rd": {
+          "count": 225,
+          "amount": 322000
+        },
+        "4th": {
+          "count": 11081,
+          "amount": 6900
+        },
+        "5th": {
+          "count": 177625,
+          "amount": 1000
+        }
+      },
+      "carryover": 261808452
     }
   ]
 }

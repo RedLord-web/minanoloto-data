@@ -1,5 +1,5 @@
 {
-  "total": 7127,
+  "total": 7128,
   "data": [
     {
       "round": 1,
@@ -163919,6 +163919,29 @@
         "set_box": {
           "count": 951,
           "amount": 21300
+        }
+      }
+    },
+    {
+      "round": 7128,
+      "date": "2026-12-03",
+      "numbers": "7416",
+      "prizes": {
+        "straight": {
+          "count": 209,
+          "amount": 302700
+        },
+        "box": {
+          "count": 377,
+          "amount": 12600
+        },
+        "set_straight": {
+          "count": 68,
+          "amount": 157600
+        },
+        "set_box": {
+          "count": 1491,
+          "amount": 6300
         }
       }
     }
