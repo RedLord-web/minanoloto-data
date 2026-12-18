@@ -1,5 +1,5 @@
 {
-  "total": 7137,
+  "total": 7139,
   "data": [
     {
       "round": 1,
@@ -164149,6 +164149,52 @@
         "set_box": {
           "count": 573,
           "amount": 43500
+        }
+      }
+    },
+    {
+      "round": 7138,
+      "date": "2026-12-17",
+      "numbers": "7147",
+      "prizes": {
+        "straight": {
+          "count": 12,
+          "amount": 794400
+        },
+        "box": {
+          "count": 215,
+          "amount": 66200
+        },
+        "set_straight": {
+          "count": 81,
+          "amount": 430300
+        },
+        "set_box": {
+          "count": 942,
+          "amount": 33100
+        }
+      }
+    },
+    {
+      "round": 7139,
+      "date": "2026-12-18",
+      "numbers": "3339",
+      "prizes": {
+        "straight": {
+          "count": 25,
+          "amount": 927900
+        },
+        "box": {
+          "count": 57,
+          "amount": 231900
+        },
+        "set_straight": {
+          "count": 76,
+          "amount": 579900
+        },
+        "set_box": {
+          "count": 148,
+          "amount": 115900
         }
       }
     }
