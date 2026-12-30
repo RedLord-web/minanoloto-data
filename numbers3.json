@@ -1,5 +1,5 @@
 {
-  "total": 7146,
+  "total": 7147,
   "data": [
     {
       "round": 1,
@@ -192940,6 +192940,33 @@
         "mini": {
           "count": 470,
           "amount": 7500
+        }
+      }
+    },
+    {
+      "round": 7147,
+      "date": "2026-12-30",
+      "numbers": "711",
+      "prizes": {
+        "straight": {
+          "count": 111,
+          "amount": 72000
+        },
+        "box": {
+          "count": 340,
+          "amount": 24000
+        },
+        "set_straight": {
+          "count": 264,
+          "amount": 48000
+        },
+        "set_box": {
+          "count": 566,
+          "amount": 12000
+        },
+        "mini": {
+          "count": 524,
+          "amount": 7200
         }
       }
     }
